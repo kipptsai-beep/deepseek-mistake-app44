@@ -56,12 +56,12 @@
         .filter-bar select { flex: 1; padding: 8px; border-radius: 40px; border: 1px solid #ddd; min-width: 100px; }
         .action-buttons-row { display: flex; gap: 8px; }
         .action-icon-btn { background: #f2f2f5; border: none; border-radius: 40px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
-        .fullscreen-camera { position: fixed; inset: 0; background: #000; z-index: 2000; display: none; flex-direction: column; }
-        .fullscreen-camera.active { display: flex; }
-        .camera-top-bar { padding: 16px; display: flex; justify-content: flex-end; background: rgba(0,0,0,0.6); color: white; font-size: 24px; }
-        #fullVideo { flex: 1; width: 100%; object-fit: cover; }
-        .camera-shutter { text-align: center; padding: 24px; }
-        .shutter-btn { background: white; width: 70px; height: 70px; border-radius: 50%; margin: 0 auto; cursor: pointer; }
+        .fullscreen-camera { position: fixed; inset: 0; background: #000; z-index: 2000; display: none; }
+        .fullscreen-camera.active { display: block; }
+        .camera-top-bar { position: absolute; top: 0; left: 0; right: 0; z-index: 10; padding: 16px 20px; display: flex; justify-content: flex-end; background: rgba(0,0,0,0.6); color: white; font-size: 24px; }
+        #fullVideo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+        .camera-shutter { position: absolute; bottom: 0; left: 0; right: 0; z-index: 10; text-align: center; background: rgba(0,0,0,0.6); padding: 20px 20px 40px; }
+        .shutter-btn { background: white; width: 70px; height: 70px; border-radius: 50%; margin: 0 auto; cursor: pointer; border: 4px solid rgba(255,255,255,0.5); }
         .crop-overlay { position: fixed; inset: 0; background: #000; z-index: 2100; display: none; flex-direction: column; }
         .crop-overlay.active { display: flex; }
         .crop-area { flex: 1; background: #0a0a0a; display: flex; align-items: center; justify-content: center; overflow: auto; }
